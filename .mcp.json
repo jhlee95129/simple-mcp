@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "my-mcp-server": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/jhlee/Project/ai/simple-mcp",
+        "python",
+        "server.py"
+      ]
+    }
+  }
+}
